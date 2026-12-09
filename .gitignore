@@ -1,0 +1,11 @@
+# run scripts (not pushed)
+run.bat
+run.sh
+
+# python / env
+venv/
+__pycache__/
+*.pyc
+
+# downloaded model (app downloads it automatically)
+models/*.task
